@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Grimório dos Encantados — Edição Completa</title>
+
+<style>
+/* =========================
+   FUNDAÇÃO VISUAL DO LIVRO
+   ========================= */
+
+body{
+    background:
+        radial-gradient(circle at 20% 20%, #14100c 0%, #070605 60%),
+        #050403;
+    font-family: Georgia, "Times New Roman", serif;
+    color:#e8e2d0;
+    margin:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+/* Livro */
+.book{
+    width:960px;
+    height:650px;
+    background:
+        linear-gradient(180deg,#19140f,#0f0c09);
+    border:8px solid #3a2d20;
+    box-shadow:
+        0 0 60px #000,
+        inset 0 0 80px rgba(0,0,0,.7);
+    position:relative;
+    overflow:hidden;
+}
+
+/* Página */
+.page{
+    position:absolute;
+    width:100%;
+    height:100%;
+    padding:48px;
+    box-sizing:border-box;
+    display:none;
+    overflow-y:auto;
+    line-height:1.6;
+    letter-spacing:.3px;
+}
+
+/* Textura sutil */
+.page::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:
+        radial-gradient(circle at 30% 40%, rgba(255,220,160,.04), transparent 60%),
+        repeating-linear-gradient(
+            0deg,
+            rgba(0,0,0,.15) 0px,
+            rgba(0,0,0,.15) 1px,
+            transparent 1px,
+            transparent 3px
+        );
+    pointer-events:none;
+}
+
+.page.active{ display:block; }
+
+/* Títulos */
+h1,h2,h3,h4{
+    color:#d6b46a;
+    margin-top:0;
+    text-shadow:0 0 6px rgba(214,180,106,.25);
+}
+
+h1{ font-size:34px; }
+h2{ font-size:26px; }
+h3{ font-size:20px; }
+
+/* Citação */
+blockquote{
+    border-left:4px solid #6b4a2b;
+    padding-left:14px;
+    color:#cfc7b0;
+    font-style:italic;
+}
+
+/* Tabelas */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin:18px 0;
+    font-size:14px;
+}
+
+th,td{
+    border:1px solid #5a4632;
+    padding:6px;
+    text-align:center;
+}
+
+th{
+    background:#221a13;
+    color:#e8d7a8;
+}
+
+/* Navegação */
+.nav{
+    position:absolute;
+    bottom:12px;
+    width:100%;
+    text-align:center;
+}
+
+button{
+    background:#3b2f22;
+    color:#e8e2d0;
+    border:none;
+    padding:10px 24px;
+    margin:5px;
+    cursor:pointer;
+    font-weight:bold;
+    letter-spacing:.5px;
+}
+
+button:hover{
+    background:#6b4a2b;
+}
+
+/* Destaques */
+.warning{
+    border:1px solid #7a2e2e;
+    background:rgba(120,20,20,.15);
+    padding:12px;
+    margin:14px 0;
+}
+
+.note{
+    border:1px solid #2e5a7a;
+    background:rgba(40,80,120,.15);
+    padding:12px;
+    margin:14px 0;
+}
+</style>
+</head>
+<body>
+
+<div class="book">
+
+<!-- =====================================
+CAPA
+===================================== -->
+<div class="page active">
+
+<h1>GRIMÓRIO DOS ENCANTADOS</h1>
+<h3>Compilação Oficial — Tomos I ao Sistema de Mutações</h3>
+
+<blockquote>
+Documento arcano estruturado em linguagem imparcial para uso em mesa e referência de design.
+</blockquote>
+
+<p>
+Este tomo não deve ser lido levianamente. O conteúdo aqui reunido descreve
+mecanismos de manipulação energética que, embora sistematizados, permanecem
+inerentemente instáveis. O leitor é advertido: compreender não implica dominar.
+</p>
+
+<p>
+O presente grimório foi compilado a partir de observações de campo,
+relatos de sobreviventes e dissecações arcanobiológicas conduzidas sob
+protocolos de risco elevado.
+</p>
+
+<div class="warning">
+<b>Advertência:</b> uso imprudente das técnicas aqui descritas pode acelerar
+processos de degeneração irreversível.
+</div>
+
+</div>
+
+<!-- =====================================
+TOMO I
+===================================== -->
+<div class="page">
+
+<h2>TOMO I — Natureza dos Encantados</h2>
+
+<h3>Definição Formal</h3>
+
+<p>
+Encantados são indivíduos capazes de canalizar energia não ordinária por meio
+de estruturas internas instáveis, denominadas neste documento como
+<b>núcleos de condução arcana</b>.
+</p>
+
+<p>
+Tal canalização concede manifestações anômalas que violam parcialmente
+as limitações físicas convencionais. Contudo, toda manifestação produz
+desgaste estrutural cumulativo.
+</p>
+
+<h3>Hipótese Estrutural</h3>
+
+<p>
+Estudos sugerem que Encantados apresentam microfraturas metafísicas
+no eixo corpo-mente-aura. Essas fraturas funcionam simultaneamente
+como condutores e pontos de falha.
+</p>
+
+<div class="note">
+Quanto maior a potência canalizada, maior a tensão sobre essas fraturas.
+</div>
+
+<h3>Princípios Fundamentais</h3>
+
+<ol>
+<li>Todo poder possui custo mensurável.</li>
+<li>Uso repetido gera Degeneração cumulativa.</li>
+<li>Falhas operacionais podem causar Reboot.</li>
+<li>Degeneração elevada provoca Mutações permanentes.</li>
+<li>Estabilidade nunca é garantida.</li>
+</ol>
+
+<h3>Classificação Operacional dos Encantados</h3>
+
+<table>
+<tr><th>Tipo</th><th>Características</th><th>Risco</th></tr>
+<tr><td>Latente</td><td>Canalização mínima</td><td>Baixo</td></tr>
+<tr><td>Desperto</td><td>Uso controlado</td><td>Médio</td></tr>
+<tr><td>Instável</td><td>Uso frequente</td><td>Alto</td></tr>
+<tr><td>Degradado</td><td>Mutações visíveis</td><td>Crítico</td></tr>
+</table>
+
+</div>
+
+<!-- =====================================
+TOMO II
+===================================== -->
+<div class="page">
+
+<h2>TOMO II — Mecânica de Ativação</h2>
+
+<h3>Fluxo Operacional Completo</h3>
+
+<p>Toda habilidade segue rigorosamente o fluxo abaixo:</p>
+
+<ol>
+<li><b>Declaração</b> — o Encantado anuncia a habilidade.</li>
+<li><b>Verificação de custo</b> — aplica-se o custo por ciclo.</li>
+<li><b>Teste de estabilidade</b>.</li>
+<li><b>Manifestação do efeito</b>.</li>
+<li><b>Acúmulo de Degeneração</b>.</li>
+<li><b>Verificação de mutação (se aplicável)</b>.</li>
+</ol>
+
+<h3>Teste de Estabilidade</h3>
+
+<p>
+Sempre que uma habilidade é ativada, o Encantado realiza um teste
+contra sua própria instabilidade interna.
+</p>
+
+<p><b>Uma falha pode gerar:</b></p>
+
+<ul>
+<li>Sobrecarga energética</li>
+<li>Reboot parcial ou total</li>
+<li>Degeneração adicional</li>
+<li>Ativação involuntária secundária</li>
+</ul>
+
+<div class="warning">
+Falhas consecutivas aumentam exponencialmente o risco de colapso.
+</div>
+
+<h3>Modificadores de Risco</h3>
+
+<table>
+<tr><th>Condição</th><th>Efeito</th></tr>
+<tr><td>Alta Degeneração</td><td>+ chance de falha</td></tr>
+<tr><td>Mutações graves</td><td>+ custo por ciclo</td></tr>
+<tr><td>Ambiente hostil</td><td>instabilidade situacional</td></tr>
+<tr><td>Catalisador superior</td><td>redução parcial de risco</td></tr>
+</table>
+
+</div>
+
+<!-- =====================================
+TOMO III
+===================================== -->
+<div class="page">
+
+<h2>TOMO III — Custos por Ciclo</h2>
+
+<p>
+O custo por ciclo representa o esforço energético necessário para manter
+uma habilidade ativa dentro de parâmetros minimamente estáveis.
+</p>
+
+<table>
+<tr><th>Nível</th><th>Custo Base</th><th>Degeneração</th></tr>
+<tr><td>1–2</td><td>1</td><td>+1</td></tr>
+<tr><td>3–4</td><td>2</td><td>+1</td></tr>
+<tr><td>5–6</td><td>3</td><td>+2</td></tr>
+<tr><td>7–8</td><td>4</td><td>+2</td></tr>
+<tr><td>9–10</td><td>5</td><td>+3</td></tr>
+<tr><td>11+</td><td>6</td><td>+3</td></tr>
+</table>
+
+<h3>Diretrizes Importantes</h3>
+
+<ul>
+<li>Custos sustentados são cobrados a cada ciclo contínuo.</li>
+<li>Degeneração mínima nunca é reduzida a zero.</li>
+<li>Mutações podem aumentar o custo real.</li>
+<li>Catalisadores podem modular eficiência.</li>
+</ul>
+
+<div class="note">
+Encantados veteranos raramente colapsam por falta de energia —  
+eles colapsam por excesso de uso.
+</div>
+
+</div>
+
+<!-- =====================================
+TOMO IV
+===================================== -->
+<div class="page">
+
+<h2>TOMO IV — Reboot por Falha</h2>
+
+<h3>Definição Técnica</h3>
+
+<p>
+Reboot é a interrupção forçada do fluxo arcano causada por falha crítica
+de estabilidade. Trata-se de um mecanismo de autoproteção imperfeito.
+</p>
+
+<table>
+<tr><th>Falha</th><th>Tipo</th><th>Efeito</th></tr>
+<tr><td>Simples</td><td>Parcial</td><td>Perde ação atual</td></tr>
+<tr><td>Crítica leve</td><td>Instável</td><td>Perde próxima ação + Deg +1</td></tr>
+<tr><td>Crítica</td><td>Severo</td><td>Habilidade cancelada + Deg +2</td></tr>
+<tr><td>Catastrófica</td><td>Total</td><td>Atordoado 1 turno + Deg +3</td></tr>
+</table>
+
+<h3>Efeitos Colaterais Possíveis</h3>
+
+<ul>
+<li>Espasmos musculares</li>
+<li>Sangramento arcano</li>
+<li>Descarga involuntária</li>
+<li>Fragmentação momentânea da consciência</li>
+</ul>
+
+</div>
+
+<!-- =====================================
+TOMO V
+===================================== -->
+<div class="page">
+
+<h2>TOMO V — Sistema de Degeneração</h2>
+
+<p>
+Degeneração mede o desgaste estrutural cumulativo do Encantado.
+Ela é permanente até intervenção específica.
+</p>
+
+<table>
+<tr><th>Faixa</th><th>Estado</th><th>Descrição</th></tr>
+<tr><td>0–9</td><td>Estável</td><td>Sem alterações visíveis</td></tr>
+<tr><td>10–19</td><td>Instável</td><td>Primeiros sinais físicos</td></tr>
+<tr><td>20–29</td><td>Corrompido</td><td>Alterações funcionais</td></tr>
+<tr><td>30–39</td><td>Distorcido</td><td>Perda de normalidade</td></tr>
+<tr><td>40+</td><td>Ruptura</td><td>Colapso iminente</td></tr>
+</table>
+
+<div class="warning">
+Degeneração não é fadiga.  
+É dano estrutural progressivo.
+</div>
+
+</div>
+
+<!-- ================= TOMO DAS MAGIAS ================= -->
+
+<section class="page">
+  <h1>Tomo das Magias de Corpo</h1>
+  <p class="subtitle">
+    Compêndio exclusivo dos efeitos das manifestações dos Encantados.
+  </p>
+</section>
+
+<!-- CICLO I -->
+<section class="page">
+  <h2>🜂 Ciclo I — Iniciação Corporal</h2>
+  <h3>Elementares</h3>
+
+  <p><strong>Ignição Menor:</strong> O Encantado gera uma chama localizada usada para combustão controlada ou dano leve contínuo.</p>
+  <p><strong>Esfera Ígnea:</strong> Uma bola de fogo arremessável que explode ao impacto causando dano em pequena área.</p>
+  <p><strong>Toque Gélido:</strong> O contato reduz a mobilidade do alvo ao resfriar rapidamente tecidos e articulações.</p>
+  <p><strong>Corrente Estática:</strong> Descarga elétrica curta que provoca espasmos musculares.</p>
+  <p><strong>Impacto de Ar:</strong> Rajada comprimida que empurra inimigos leves.</p>
+  <p><strong>Pulso Térmico:</strong> Onda curta de calor que afasta criaturas próximas.</p>
+  <p><strong>Lâmina de Vento:</strong> Corte de ar projetado em linha reta.</p>
+  <p><strong>Centelha Direcionada:</strong> Disparo elétrico preciso contra um ponto específico.</p>
+  <p><strong>Onda de Calor:</strong> Elevação térmica que causa fadiga progressiva.</p>
+  <p><strong>Fragmento Cristalino:</strong> Projétil mineral perfurante condensado.</p>
+</section>
+
+<section class="page">
+  <h3>Naturais</h3>
+
+  <p><strong>Regeneração Superficial:</strong> Fecha ferimentos leves rapidamente.</p>
+  <p><strong>Endurecimento Cutâneo:</strong> A pele torna-se temporariamente mais resistente.</p>
+  <p><strong>Respiração Adaptativa:</strong> Permite suportar ambientes adversos leves.</p>
+  <p><strong>Crescimento Muscular Brevíssimo:</strong> Aumento momentâneo de força.</p>
+  <p><strong>Flexibilidade Aumentada:</strong> Amplia mobilidade articular.</p>
+  <p><strong>Visão Aguçada:</strong> Melhora foco e visão em baixa luz.</p>
+  <p><strong>Purificação Orgânica:</strong> Neutraliza toxinas leves.</p>
+  <p><strong>Metabolismo Acelerado:</strong> Reduz fadiga por curto período.</p>
+  <p><strong>Resistência Natural:</strong> Aumenta tolerância à dor moderada.</p>
+  <p><strong>Estabilização Corporal:</strong> Controla tremores e instabilidades leves.</p>
+</section>
+
+<section class="page">
+  <h3>Originais</h3>
+
+  <p><strong>Matriz Autoral I:</strong> Técnica própria simples de baixa escala.</p>
+  <p><strong>Selo Corporal Próprio:</strong> Marca arcana que concede pequeno benefício passivo.</p>
+  <p><strong>Fluxo Singular:</strong> Alteração breve do fluxo energético corporal.</p>
+  <p><strong>Técnica Proprietária:</strong> Manobra personalizada físico-arcana.</p>
+  <p><strong>Marca de Criação:</strong> Assinatura energética aplicada a um alvo.</p>
+</section>
+
+<!-- CICLO II -->
+<section class="page">
+  <h2>🜂 Ciclo II — Domínio Intermediário</h2>
+  <h3>Elementares</h3>
+
+  <p><strong>Explosão Ígnea:</strong> Detonação de fogo em área média.</p>
+  <p><strong>Congelamento Parcial:</strong> Reduz drasticamente a mobilidade do alvo.</p>
+  <p><strong>Descarga Condensada:</strong> Raio elétrico concentrado com possível paralisia.</p>
+  <p><strong>Turbilhão de Ar:</strong> Corrente giratória que desestabiliza múltiplos inimigos.</p>
+  <p><strong>Compressão Térmica:</strong> Calor concentrado em ponto único.</p>
+  <p><strong>Projeção Elemental Média:</strong> Forma elemental ofensiva mais robusta.</p>
+</section>
+
+<section class="page">
+  <h3>Naturais</h3>
+
+  <p><strong>Regeneração Moderada:</strong> Recupera ferimentos médios.</p>
+  <p><strong>Fortificação Óssea:</strong> Ossos temporariamente mais densos.</p>
+  <p><strong>Adaptação Ambiental:</strong> Ajuste a condições extremas moderadas.</p>
+  <p><strong>Expansão Sensorial:</strong> Amplia percepção além da visão.</p>
+  <p><strong>Mutação Controlada:</strong> Alteração corporal localizada consciente.</p>
+  <p><strong>Estabilidade Orgânica:</strong> Mantém funcionamento sob estresse.</p>
+</section>
+
+<section class="page">
+  <h3>Originais</h3>
+
+  <p><strong>Matriz Autoral II:</strong> Técnica própria mais potente.</p>
+  <p><strong>Técnica Exclusiva:</strong> Habilidade única de aplicação tática.</p>
+  <p><strong>Padrão Singular:</strong> Alteração temporária personalizada.</p>
+  <p><strong>Ressonância Própria:</strong> Amplifica uma capacidade do usuário.</p>
+</section>
+
+<!-- CICLO III -->
+<section class="page">
+  <h2>🜂 Ciclo III — Maestria Corporal</h2>
+
+  <p><strong>Tempestade Ígnea:</strong> Chuva de fogo localizada.</p>
+  <p><strong>Zero Absoluto Local:</strong> Zona de frio extremo desacelerador.</p>
+  <p><strong>Arco de Plasma:</strong> Disparo energético perfurante.</p>
+  <p><strong>Implosão Elemental:</strong> Compressão interna destrutiva.</p>
+
+  <p><strong>Regeneração Profunda:</strong> Recupera ferimentos graves.</p>
+  <p><strong>Metamorfose Parcial:</strong> Transformação corporal funcional.</p>
+  <p><strong>Adaptação Extrema:</strong> Sobrevivência em ambientes severos.</p>
+  <p><strong>Corpo Resiliente:</strong> Redução significativa de dano.</p>
+
+  <p><strong>Matriz Autoral III:</strong> Técnica própria de alta complexidade.</p>
+  <p><strong>Singularidade Arcana:</strong> Distorção corporal rara.</p>
+  <p><strong>Técnica Inédita:</strong> Criação máxima pré-Obra Magna.</p>
+</section>
+
+<!-- CICLO IV -->
+<section class="page">
+  <h2>🜂 Ciclo IV — Ascensão</h2>
+
+  <p><strong>Cataclismo Elemental:</strong> Liberação massiva de energia em grande área.</p>
+  <p><strong>Domínio Absoluto do Elemento:</strong> Controle quase total por curto período.</p>
+  <p><strong>Manifestação Primordial:</strong> Materialização quase viva do elemento.</p>
+
+  <p><strong>Regeneração Suprema:</strong> Recupera danos críticos rapidamente.</p>
+  <p><strong>Transfiguração Orgânica:</strong> Reestrutura profundamente o corpo.</p>
+  <p><strong>Corpo Perfeito:</strong> Eficiência biológica máxima temporária.</p>
+
+  <p><strong>Obra Magna Corporal:</strong> Técnica definitiva única do Encantado.</p>
+</section>
+
+<!-- ================= FIM DO TOMO ================= -->
+<!-- =====================================
+TOMO VI
+===================================== -->
+<div class="page">
+
+<h2>TOMO VI — Mutações por Degeneração</h2>
+
+<p>
+Quando limites seguros são ultrapassados, o Encantado sofre alterações
+permanentes. As mutações são cumulativas salvo indicação contrária.
+</p>
+
+<h3>Estágio de Ruptura (40+)</h3>
+
+<table>
+<tr><th>d4</th><th>Resultado</th></tr>
+<tr><td>1</td><td>Perde o controle por 1 turno</td></tr>
+<tr><td>2</td><td>Sofre dano interno</td></tr>
+<tr><td>3</td><td>Ativa habilidade involuntariamente</td></tr>
+<tr><td>4</td><td>Instabilidade latente</td></tr>
+</table>
+
+<h3>Regra de Reversão (Opcional)</h3>
+
+<ul>
+<li>Ritual de purificação</li>
+<li>Marco narrativo significativo</li>
+<li>Custo permanente definido pelo mestre</li>
+</ul>
+
+<h3>Notas de Design</h3>
+
+<ul>
+<li>Punir uso excessivo de poder</li>
+<li>Incentivar gerenciamento de risco</li>
+<li>Criar horror corporal progressivo</li>
+<li>Manter tensão crescente</li>
+</ul>
+
+<p><i>Fim da Compilação Atual</i></p>
+
+</div>
+
+<div class="nav">
+<button onclick="prevPage()">◀ Página</button>
+<button onclick="nextPage()">Página ▶</button>
+</div>
+
+</div>
+
+<script>
+let current=0;
+const pages=document.querySelectorAll(".page");
+
+function showPage(i){
+  pages.forEach(p=>p.classList.remove("active"));
+  pages[i].classList.add("active");
+}
+
+function nextPage(){
+  if(current < pages.length-1){
+    current++;
+    showPage(current);
+  }
+}
+
+function prevPage(){
+  if(current > 0){
+    current--;
+    showPage(current);
+  }
+}
+</script>
+
+</body>
+</html>
